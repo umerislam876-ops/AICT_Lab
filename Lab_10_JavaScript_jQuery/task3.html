@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 10 - Task 3</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <h1>Air University</h1>
+
+    <p id="message">Welcome to Air University!</p>
+
+    <button id="btn">Say Goodbye</button>
+
+    <script>
+        
+        $(document).ready(function(){
+            $("#btn").click(function(){
+                $("#message").text("Goodbye! Best wishes for your future.");
+            });
+        });
+    </script>
+
+</body>
+</html>
